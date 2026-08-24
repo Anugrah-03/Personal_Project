@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "My Browser Activity Logger",
+  "version": "1.0",
+  "description": "Logs browser activity.",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
